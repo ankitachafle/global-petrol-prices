@@ -85,3 +85,7 @@ async def serve_dashboard():
 @app.get("/analysis.html")
 async def serve_analysis():
     return FileResponse("templates/analysis.html")
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(app, host="0.0.0.0", port=8000)
