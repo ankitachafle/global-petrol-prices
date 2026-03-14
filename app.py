@@ -18,11 +18,11 @@ app.mount("/static", StaticFiles(directory="static"), name="static")
 
 # Load Models
 try:
-    with open("model (4).pkl", "rb") as f:
+    with open("model.pkl", "rb") as f:
         model = pickle.load(f)
-    with open("scaler (7).pkl", "rb") as f:
+    with open("scaler.pkl", "rb") as f:
         scaler = pickle.load(f)
-    with open("encoder (7).pkl", "rb") as f:
+    with open("encoder.pkl", "rb") as f:
         encoder = pickle.load(f)
 except Exception as e:
     print(f"Error loading models: {e}")
